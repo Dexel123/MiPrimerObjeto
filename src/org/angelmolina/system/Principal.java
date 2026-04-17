@@ -16,7 +16,7 @@ public class Principal {
         System.out.println("Hola mundo! este es mi primer objeto (aun no esta)");
         //INSTANCIA DEL CLASE pERRO:NEW
         Perro tommy = new Perro();
-        
+        Perro perro2 = new Perro();
         System.out.println("Nombre: " +tommy.getNombre()+".");
         tommy.setNombre("Tommy");
         System.out.println("nombre despues del set: " +tommy.getNombre());
@@ -28,7 +28,8 @@ public class Principal {
         tommy.ladrar();
         System.out.println("Esta vivoooooooo!");
         
-        
+        perro2.setNombre("pepe");
+        perro2.setColor("morado");
         
         
         System.out.println("----------------------------------------------------------------------");
